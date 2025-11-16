@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Moudjibath Olatoyossi OROUGBE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Moudjibath Olatoyossi OROUGBE</h1>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil">
+      <div class="accueil-content">
+        <p>Bienvenue sur mon Portfolio!</p>
+        <p>Je suis Olatoyossi, Développeuse en devenir passionnée par le Web et le design.</p>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <div class="apropos-container">
+        <div class="apropos-texte">
+         <h2>À propos</h2>
+         <p>Je m'appelle Moudjibath Olatoyossi OROUGBE, passionnée par la création de sites Web modernes et interactifs.</p>
+         <p>Je suis actuellement étudiante en développement Web, et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+         <p>Je suis aussi étudiante en Planification et Suivi-Evaluation des Projets</p>
+         <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+         <a href="documents/CV_Moudjibath_OROUGBE.pdf" class="btn">Télécharger mon CV</a>
+        </div>
+        <div class="apropos-photo">
+         <img src="images/Moudjibath.jpg"  class="photo-profil">
+        </div>
+      </div>
+    </section>
+
+    <section id="projets">
+     <h2>Mes Projets</h2>
+        <div class="card">
+          <h3>Mini-jeu interactif</h3>
+          <p>Un jeu simple en JavaScript utilisant les événements du DOM.</p>
+          <button id="startGame">Lancer le jeu</button>
+          <p id="resultatJeu"></p>
+        </div>
+        <div class="card">
+          <h3>Mini-jeu : Clic rapide</h3>
+          <button onclick="startClickGame()">Jouer</button>
+          <div id="click-game" class="game"></div>
+        </div>
+    </section>
+
+    <section id="competences">
+     <h2>Compétences</h2>
+     <div class="competences-container">
+      <div class="competence-categorie">
+        <h3>Hard skills</h3>
+        <div class="softskill">
+         <span>HTML</span>
+         <div class="bar"><div class="level" style="--width: 95%;"></div></div>
+        </div>
+        <div class="softskill">
+         <span>CSS</span>
+         <div class="bar"><div class="level" style="--width: 85%;"></div></div>
+        </div>
+        <div class="softskill">
+         <span>JavaScript</span>
+         <div class="bar"><div class="level" style="--width: 70%;"></div></div>
+        </div>
+        <div class="softskill">
+         <span>VS Code</span>
+         <div class="bar"><div class="level" style="--width: 96%;"></div></div>
+        </div>
+      </div>
+      <div class="competence-categorie">
+        <h3>Soft Skills</h3>
+        <div class="softskill">
+         <span>Gestion de Projet</span>
+         <div class="bar"><div class="level" style="--width: 70%;"></div></div>
+        </div>
+        <div class="softskill">
+         <span>Résolution de Problème</span>
+         <div class="bar"><div class="level" style="--width: 85%;"></div></div>
+        </div>
+        <div class="softskill">
+         <span>Adaptabilité</span>
+         <div class="bar"><div class="level" style="--width: 95%;"></div></div>
+        </div>
+      </div>
+     </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-container">
+       <h2>Vous avez un projet en tête ?</h2>
+       <p>N’hésitez pas à me contacter, je serai ravie d’en discuter 👇</p>
+      </div>
+     <form onsubmit="return validateForm()">
+       <input type="text" id="name" placeholder="Nom complet">
+       <input type="email" id="email" placeholder="Adresse e-mail">
+       <textarea id="message" placeholder="Votre message"></textarea>
+       <button type="submit">Envoyer</button>
+     </form>
+    </section>
+  </main>
+  <footer>
+    <p> Designed by Moudjibath Olatoyossi OROUGBE with HTML,CSS,JS  Tous droits réservés-2025</p>
+  </footer>
+</body>
+</html>
